@@ -89,7 +89,7 @@ then
 fi
 
 pushd "$TARGET_DIR" > /dev/null
-CHANGES=`git status`
+CHANGES=`git status -s`
 popd > /dev/null
 
 if [ -n "$CHANGES" ];
