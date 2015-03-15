@@ -9,7 +9,7 @@ pushd "$PARENT_DIR" > /dev/null
 PARENT_DIR=`pwd`
 popd > /dev/null
 
-TARGET_DIR_NAME=dotfiles-hotdox
+TARGET_DIR_NAME=dotfiles-whalebot
 TARGET_DIR=$PARENT_DIR/$TARGET_DIR_NAME
 
 if [ -f "$TARGET_DIR" ];
@@ -19,12 +19,16 @@ then
     mv "$TARGET_DIR" "$TARGET_DIR_MOVED"
 fi
 
-TARGET_REPOSITORY="https://dotfiles-hotdox.googlecode.com/svn/trunk"
+TARGET_REPOSITORY="https://bitbucket.org/whalebot_helmsman/dotfiles-whalebot.git"
 
 if [ -d "$TARGET_DIR" ];
 then
-    REPOSITORY=`svn info "$TARGET_DIR" | grep '^URL:' | sed 's/^URL: *//'`
-    if [ "$REPOSITORY" != "$TARGET_REPOSITORY" ];
+    pushd "$TARGET_DIR"
+    git status > /dev/null 2> /dev/null
+    IS_GIT="$?"
+    popd > /dev/null
+
+    if [ "$IS_GIT" != "0" ];
     then
         TARGET_DIR_MOVED=${TARGET_DIR}.dir.old
         echo "moving existing dir \"$TARGET_DIR\" to \"$TARGET_DIR_MOVED\""
@@ -32,12 +36,11 @@ then
     fi
 fi
 
-TARGET_USER="whalebot.helmsman@gmail.com"
 UPDATE_TIMESTAMP_FILE_NAME=timestamp
 UPDATE_TIMESTAMP_FILE=$TARGET_DIR/$UPDATE_TIMESTAMP_FILE_NAME
 if [ ! -d "$TARGET_DIR" ];
 then
-    svn co "$TARGET_REPOSITORY" "$TARGET_DIR" --username "$TARGET_USER" --trust-server-cert --non-interactive
+    git clone "$TARGET_REPOSITORY" "$TARGET_DIR"
     date +%s > $UPDATE_TIMESTAMP_FILE
     echo "0" >> $UPDATE_TIMESTAMP_FILE
 fi
@@ -58,7 +61,9 @@ fi
 if [ "$TIME_SINCE_LAST_UPDATE" -gt "$DAY_LENGTH_IN_SECONDS" ];
 then
     echo "update \"$TARGET_DIR_NAME\""
-    svn up "$TARGET_DIR"
+    pushd "$TARGET_DIR"
+    git pull
+    popd > /dev/null
     echo "$NOW" > $UPDATE_TIMESTAMP_FILE
 fi
 
@@ -83,7 +88,10 @@ then
     echo "$CALL_STRING" >> $BASHRC
 fi
 
-CHANGES=`svn stat "$TARGET_DIR"`
+pushd "$TARGET_DIR"
+CHANGES=`git status`
+popd > /dev/null
+
 if [ -n "$CHANGES" ];
 then
     echo "changes in \"$TARGET_DIR\" do not forget to commit"
