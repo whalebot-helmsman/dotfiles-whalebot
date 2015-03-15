@@ -37,7 +37,7 @@ function link_to {
     then
         if [ -n "$CHMOD" ];
         then
-            chmod "$CHMOD" "$LINK"
+            chmod "$CHMOD" "$LINK_FULL"
         fi
         return
     fi
