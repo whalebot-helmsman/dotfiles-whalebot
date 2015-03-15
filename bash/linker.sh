@@ -35,6 +35,10 @@ function link_to {
 
     if [ "$LINK_LINKED_TO" = "$SOURCE_FILE_FULL" ];
     then
+        if [ -n "$CHMOD" ];
+        then
+            chmod "$CHMOD" "$LINK"
+        fi
         return
     fi
 
