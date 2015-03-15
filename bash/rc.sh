@@ -9,7 +9,7 @@ pushd "$PARENT_DIR" > /dev/null
 PARENT_DIR=`pwd`
 popd > /dev/null
 
-TARGET_DIR_NAME=dotfiles-hotdox
+TARGET_DIR_NAME=dotfiles-whalebot
 TARGET_DIR=$PARENT_DIR/$TARGET_DIR_NAME
 pushd "$TARGET_DIR" > /dev/null
 TARGET_DIR=`pwd`
