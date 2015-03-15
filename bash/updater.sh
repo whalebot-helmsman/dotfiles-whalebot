@@ -93,21 +93,16 @@ UNCOMMITED_CHANGES=`git status -s`
 UNPUSHED_CHANGES=`git log origin/master..HEAD`
 popd > /dev/null
 
-SOMETHING_SHOWED=''
 
 if [ -n "$UNCOMMITED_CHANGES"];
 then
     echo "$UNCOMMITED_CHANGES"
-    SOMETHING_SHOWED='yes'
+    echo "uncommited changes in \"$TARGET_DIR\" do not forget to commit"
 fi
 
 if [ -n "$UNPUSHED_CHANGES"];
 then
     echo "$UNPUSHED_CHANGES"
-    SOMETHING_SHOWED='yes'
+    echo "unpushed changes in \"$TARGET_DIR\" do not forget to push"
 fi
 
-if [ -n "$SOMETHING_SHOWED" ];
-then
-    echo "changes in \"$TARGET_DIR\" do not forget to commit"
-fi
