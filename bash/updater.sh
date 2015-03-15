@@ -94,13 +94,13 @@ UNPUSHED_CHANGES=`git log origin/master..HEAD`
 popd > /dev/null
 
 
-if [ -n "$UNCOMMITED_CHANGES"];
+if [ -n "$UNCOMMITED_CHANGES" ];
 then
     echo "$UNCOMMITED_CHANGES"
     echo "uncommited changes in \"$TARGET_DIR\" do not forget to commit"
 fi
 
-if [ -n "$UNPUSHED_CHANGES"];
+if [ -n "$UNPUSHED_CHANGES" ];
 then
     echo "$UNPUSHED_CHANGES"
     echo "unpushed changes in \"$TARGET_DIR\" do not forget to push"
