@@ -1,0 +1,3 @@
+1. gdb init customizing for old gdb
+    1.1 do not use python
+    1.2 use special helpers

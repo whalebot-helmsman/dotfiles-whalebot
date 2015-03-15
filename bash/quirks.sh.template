@@ -1,0 +1,6 @@
+#this is template file for "bash/quirks.sh"
+#use this file to customize to current machine
+#but not store it in SCM, as it is unique for every machine
+
+#e.g current version
+#export python python2.7
