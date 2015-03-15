@@ -90,7 +90,7 @@ fi
 
 pushd "$TARGET_DIR" > /dev/null
 UNCOMMITED_CHANGES=`git status -s`
-UNPUSHED_CHANGES=`git origin/master..HEAD`
+UNPUSHED_CHANGES=`git log origin/master..HEAD`
 popd > /dev/null
 
 SOMETHING_SHOWED=''
