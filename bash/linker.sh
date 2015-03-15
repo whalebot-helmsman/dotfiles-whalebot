@@ -22,6 +22,7 @@ popd > /dev/null
 function link_to {
     local SOURCE_FILE=$1
     local LINK=$2
+    local CHMOD=$3
     local SOURCE_FILE_FULL=$TARGET_DIR/$SOURCE_FILE
     local LINK_FULL=$PARENT_DIR/$LINK
 
@@ -48,6 +49,10 @@ function link_to {
     mkdir -p $LINK_DIR
     pushd "$PARENT_DIR" > /dev/null
     ln -s "$SOURCE_FILE_FULL" "$LINK"
+    if [ -n "$CHMOD" ];
+    then
+        chmod "$CHMOD" "$LINK"
+    fi
     popd > /dev/null
 }
 
@@ -58,7 +63,7 @@ vim/.vimrc	.vimrc
 vim/.gvimrc	.gvimrc
 svn/config	.subversion/config
 hg/.hgrc	.hgrc
-ssh/config	.ssh/config
+ssh/config	.ssh/config	600
 pentadactyl/.pentadactylrc	.pentadactylrc
 bash/.inputrc	.inputrc
 bash/.bash_profile	.bash_profile
@@ -75,6 +80,7 @@ do
 
     SOURCE=`echo "$TASK" | cut -f 1`
     LINKNAME=`echo "$TASK" | cut -f 2`
+    CHMOD=`echo "$TASK" | cut -f 2`
 
-    link_to "$SOURCE" "$LINKNAME"
+    link_to "$SOURCE" "$LINKNAME" "$CHMOD"
 done
