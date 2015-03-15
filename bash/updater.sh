@@ -23,7 +23,7 @@ TARGET_REPOSITORY="https://bitbucket.org/whalebot_helmsman/dotfiles-whalebot.git
 
 if [ -d "$TARGET_DIR" ];
 then
-    pushd "$TARGET_DIR"
+    pushd "$TARGET_DIR" > /dev/null
     git status > /dev/null 2> /dev/null
     IS_GIT="$?"
     popd > /dev/null
@@ -61,7 +61,7 @@ fi
 if [ "$TIME_SINCE_LAST_UPDATE" -gt "$DAY_LENGTH_IN_SECONDS" ];
 then
     echo "update \"$TARGET_DIR_NAME\""
-    pushd "$TARGET_DIR"
+    pushd "$TARGET_DIR" > /dev/null
     git pull
     popd > /dev/null
     echo "$NOW" > $UPDATE_TIMESTAMP_FILE
@@ -88,7 +88,7 @@ then
     echo "$CALL_STRING" >> $BASHRC
 fi
 
-pushd "$TARGET_DIR"
+pushd "$TARGET_DIR" > /dev/null
 CHANGES=`git status`
 popd > /dev/null
 
