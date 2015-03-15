@@ -84,7 +84,7 @@ do
 
     SOURCE=`echo "$TASK" | cut -f 1`
     LINKNAME=`echo "$TASK" | cut -f 2`
-    CHMOD=`echo "$TASK" | cut -f 2`
+    CHMOD=`echo "$TASK" | cut -f 3`
 
     link_to "$SOURCE" "$LINKNAME" "$CHMOD"
 done
