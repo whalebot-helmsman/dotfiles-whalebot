@@ -89,12 +89,25 @@ then
 fi
 
 pushd "$TARGET_DIR" > /dev/null
-CHANGES=`git status -s`
+UNCOMMITED_CHANGES=`git status -s`
+UNPUSHED_CHANGES=`git origin/master..HEAD`
 popd > /dev/null
 
-if [ -n "$CHANGES" ];
+SOMETHING_SHOWED=''
+
+if [ -n "$UNCOMMITED_CHANGES"];
 then
-    echo "changes in \"$TARGET_DIR\" do not forget to commit"
-    echo "$CHANGES"
+    echo "$UNCOMMITED_CHANGES"
+    SOMETHING_SHOWED='yes'
 fi
 
+if [ -n "$UNPUSHED_CHANGES"];
+then
+    echo "$UNPUSHED_CHANGES"
+    SOMETHING_SHOWED='yes'
+fi
+
+if [ -n "$SOMETHING_SHOWED"];
+then
+    echo "changes in \"$TARGET_DIR\" do not forget to commit"
+fi
