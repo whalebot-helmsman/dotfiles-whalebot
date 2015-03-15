@@ -107,7 +107,7 @@ then
     SOMETHING_SHOWED='yes'
 fi
 
-if [ -n "$SOMETHING_SHOWED"];
+if [ -n "$SOMETHING_SHOWED" ];
 then
     echo "changes in \"$TARGET_DIR\" do not forget to commit"
 fi
