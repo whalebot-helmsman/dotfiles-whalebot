@@ -45,6 +45,8 @@ $TARGET_DIR/utils/ack
 $TARGET_DIR/utils/pyciller.sh
 $TARGET_DIR/utils/getrandom.py
 $TARGET_DIR/utils/icdiff
+$TARGET_DIR/utils/setclip.sh
+$TARGET_DIR/utils/getclip.sh
 "
 
 for SCRIPT in $SCRIPTS;
@@ -81,6 +83,3 @@ for ADDER in $ADD_TO_PATH;
 do
     add_to_path "$ADDER"
 done
-
-alias setclip='xclip -selection c'
-alias getclip='xclip -selection clipboard -o'
