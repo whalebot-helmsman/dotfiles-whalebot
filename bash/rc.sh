@@ -81,3 +81,6 @@ for ADDER in $ADD_TO_PATH;
 do
     add_to_path "$ADDER"
 done
+
+alias setclip='xclip -selection c'
+alias getclip='xclip -selection clipboard -o'
