@@ -40,3 +40,9 @@ Host fetcher-selectel
 Host taiga-desktop
     Hostname 192.168.1.171
     User hotdox
+Host virt-ubuntu
+    Hostname 192.168.122.101
+    User google-play-text-db
+Host virt-centos
+    Hostname 192.168.122.12
+    User hotdox
