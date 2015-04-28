@@ -83,3 +83,7 @@ for ADDER in $ADD_TO_PATH;
 do
     add_to_path "$ADDER"
 done
+
+# support for color output in GCC>=4.9
+# does not work in ninja
+export GCC_COLORS='error=01;31:warning=01;35:note=01;36:caret=01;32:locus=01:quote=01'
