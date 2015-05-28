@@ -49,3 +49,6 @@ Host virt-centos
 Host appyard-metadata
     Hostname 192.168.1.29
     User nikita
+Host external-fetcher
+    Hostname 188.225.77.177
+    User fetcher
