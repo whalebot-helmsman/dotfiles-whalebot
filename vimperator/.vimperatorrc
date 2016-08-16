@@ -1,0 +1,5 @@
+set gui=noaddons,nobookmarks,nomenu,nonavigation,tabs
+map  s ogoogle<Space>
+map  S tgoogle<Space>
+noremap l :tabnext<CR>
+noremap h :tabprevious<CR>
