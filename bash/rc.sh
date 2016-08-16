@@ -47,6 +47,7 @@ $TARGET_DIR/utils/getrandom.py
 $TARGET_DIR/utils/icdiff
 $TARGET_DIR/utils/setclip.sh
 $TARGET_DIR/utils/getclip.sh
+$TARGET_DIR/utils/json_reformat.py
 "
 
 for SCRIPT in $SCRIPTS;
