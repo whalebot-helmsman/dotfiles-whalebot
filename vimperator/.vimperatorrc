@@ -1,4 +1,5 @@
 set gui=noaddons,nobookmarks,nomenu,nonavigation,tabs
+set focuscontent=true
 map  s ogoogle<Space>
 map  S tgoogle<Space>
 noremap l :tabnext<CR>
