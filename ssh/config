@@ -1,3 +1,6 @@
 Host remote-dev
-    Hostname 194.87.237.227
+    Hostname 51.15.74.162
     User hotdox
+
+Host github
+    Hostname github.com
