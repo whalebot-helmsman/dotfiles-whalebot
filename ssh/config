@@ -2,5 +2,9 @@ Host remote-dev
     Hostname 51.15.74.162
     User hotdox
 
+Host scrap-dev
+    Hostname dsc-dev-01.dc21.scrapinghub.com 
+    User nikita
+
 Host github
     Hostname github.com
