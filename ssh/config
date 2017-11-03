@@ -12,3 +12,8 @@ Host scrap-dev-02
 
 Host github
     Hostname github.com
+
+Host amazon
+    Hostname ec2-18-216-21-125.us-east-2.compute.amazonaws.com
+    User ec2-user
+    IdentityFile ~/.ssh/amazon-aws.pem
