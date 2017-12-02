@@ -2,10 +2,6 @@ Host remote-dev
     Hostname 51.15.74.162
     User hotdox
 
-Host scrap-dev-01
-    Hostname dsc-dev-01.dc21.scrapinghub.com
-    User nikita
-
 Host scrap-dev-02
     Hostname dsc-dev-02.dc21.scrapinghub.com
     User nikita
