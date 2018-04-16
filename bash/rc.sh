@@ -71,7 +71,7 @@ function add_to_path {
 
     if [[ ":$PATH:" != *":$ADDER:"* ]] && [[ ":$PATH:" != *":$ADDER/:"* ]];
     then
-        PATH="$PATH:$ADDER"
+        PATH="$ADDER:$PATH"
     fi
 }
 
