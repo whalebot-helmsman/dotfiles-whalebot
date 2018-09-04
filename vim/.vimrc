@@ -167,3 +167,5 @@ nnoremap <C-H> <C-W><C-H>
 if &history < 1000
   set history=1000
 endif
+
+set viminfo+=:1000
