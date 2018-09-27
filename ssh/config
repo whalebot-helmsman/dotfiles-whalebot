@@ -7,7 +7,7 @@ Host scrap-dev-02
     User nikita
 
 Host scrap-dev-03
-    Hostname dsc-dev-02.dc21.scrapinghub.com
+    Hostname dsc-dev-03.dc21.scrapinghub.com
     User nikita
 
 Host github
