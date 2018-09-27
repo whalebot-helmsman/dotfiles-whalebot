@@ -6,6 +6,10 @@ Host scrap-dev-02
     Hostname dsc-dev-02.dc21.scrapinghub.com
     User nikita
 
+Host scrap-dev-03
+    Hostname dsc-dev-02.dc21.scrapinghub.com
+    User nikita
+
 Host github
     Hostname github.com
 
@@ -13,3 +17,8 @@ Host amazon
     Hostname ec2-18-216-21-125.us-east-2.compute.amazonaws.com
     User ec2-user
     IdentityFile ~/.ssh/amazon-aws.pem
+
+Host gcp
+    Hostname 35.204.73.174
+    User emathemat
+    IdentityFile ~/.ssh/id_rsa_google
