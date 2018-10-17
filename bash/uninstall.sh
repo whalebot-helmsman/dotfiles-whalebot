@@ -8,4 +8,5 @@ rm -rf "${HOME}/.gdbinit" \
        "${HOME}/.pentadactylrc" \
        "${HOME}/.inputrc" \
        "${HOME}/.bash_profile" \
+       "${HOME}/.tmux.conf" \
        "${HOME}/.pip/pip.conf"
