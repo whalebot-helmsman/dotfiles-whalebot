@@ -1,1 +1,1 @@
-vim +'r!date' ~/did.txt
+vim +'normal Go' +'r!date' ~/did.txt
