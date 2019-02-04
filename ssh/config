@@ -26,3 +26,12 @@ Host gcp
     Hostname 35.204.73.174
     User emathemat
     IdentityFile ~/.ssh/id_rsa_google
+
+Host oc2
+  HostName 108.61.203.237
+  User bitedge
+
+Host kinsta
+  HostName 35.188.253.117
+  User bitedge
+  Port 21350
