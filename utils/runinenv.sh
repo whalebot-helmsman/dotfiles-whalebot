@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 set -e
 
-VENV=$1
-if [ -z $VENV ]; then
+venv=$1
+if [ -z $venv ]; then
     echo "usage: runinenv [virtualenv_path] CMDS"
     exit 1
 fi
 
-. ${VENV}/bin/activate
+. ${venv}/bin/activate
 shift 1
-echo "Executing $@ in ${VENV}" >&2
+echo "Executing $@ in ${venv}" >&2
 exec "$@"
 deactivate
