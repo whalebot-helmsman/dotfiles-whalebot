@@ -8,12 +8,14 @@ windows() { [[ -n "$WINDIR" ]]; }
 make_link() {
     # Link-creation mode.
     if windows; then
+        linkname=`cygpath -wa "$1"`
+        target=`cygpath -wa "$2"`
         # Windows needs to be told if it's a directory or not. Infer that.
         # Also: note that we convert `/` to `\`. In this case it's necessary.
         if [[ -d "$2" ]]; then
-            cmd <<< "mklink /D \"$1\" \"${2//\//\\}\"" > /dev/null
+            cmd <<< "mklink /D \"${linkname}\" \"${target}\"" > /dev/null
         else
-            cmd <<< "mklink \"$1\" \"${2//\//\\}\"" > /dev/null
+            cmd <<< "mklink \"${linkname}\" \"${target}\"" > /dev/null
         fi
     else
         # You know what? I think ln's parameters are backwards.
