@@ -7,7 +7,26 @@ if [ -z $venv ]; then
     exit 1
 fi
 
-. ${venv}/bin/activate
+possible_dirs=(
+                Script
+                bin
+              )
+
+function env_dir {
+    echo "${venv}/${1}/activate"
+}
+
+for dir in "${possible_dirs[@]}"
+do
+    activate_file=`env_dir $dir`
+    if [ -f "$activate_file" ];
+    then
+        break
+    fi
+done
+
+activate_file=`env_dir $dir`
+. ${activate_file}
 shift 1
 echo "Executing $@ in ${venv}" >&2
 exec "$@"
