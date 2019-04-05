@@ -8,7 +8,7 @@ if [ -z $venv ]; then
 fi
 
 possible_dirs=(
-                Script
+                Scripts
                 bin
               )
 
