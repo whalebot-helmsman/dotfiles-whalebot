@@ -1,6 +1,3 @@
-Host *
-    ForwardAgent yes
-
 Host remote-dev
     Hostname 51.15.74.162
     User hotdox
