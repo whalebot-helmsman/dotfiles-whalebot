@@ -36,18 +36,13 @@ HISTSIZE=1000000
 shopt -s histappend
 
 SCRIPTS="
-$TARGET_DIR/svn/scripts/svn_diff.py
-$TARGET_DIR/svn/scripts/diffwrap.sh
-$TARGET_DIR/svn/scripts/svn_smart_diff.sh
 $TARGET_DIR/make/hmake
 $TARGET_DIR/make/highlight-gcc.py
 $TARGET_DIR/utils/ack
 $TARGET_DIR/utils/pyciller.sh
 $TARGET_DIR/utils/getrandom.py
-$TARGET_DIR/utils/icdiff
 $TARGET_DIR/utils/setclip.sh
 $TARGET_DIR/utils/getclip.sh
-$TARGET_DIR/utils/json_reformat.py
 "
 
 for SCRIPT in $SCRIPTS;
