@@ -89,11 +89,8 @@ gdb/.gdbinit	.gdbinit
 vim/.vim	.vim
 vim/.vimrc	.vimrc
 vim/.gvimrc	.gvimrc
-svn/config	.subversion/config
 hg/.hgrc	.hgrc
 ssh/config	.ssh/config	600
-pentadactyl/.pentadactylrc	.pentadactylrc
-vimperator/.vimperatorrc	.vimperatorrc
 bash/.inputrc	.inputrc
 bash/.bash_profile	.bash_profile
 pip/pip.conf	.pip/pip.conf
