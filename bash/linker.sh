@@ -85,7 +85,6 @@ function link_to {
 
 TASKS='
 git/.gitconfig	.gitconfig
-gdb/.gdbinit	.gdbinit
 vim/.vim	.vim
 vim/.vimrc	.vimrc
 vim/.gvimrc	.gvimrc
