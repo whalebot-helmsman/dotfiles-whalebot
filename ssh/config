@@ -4,14 +4,17 @@ Host remote-dev
 
 Host scrap-dev-02
     Hostname dsc-dev-02.dc21.scrapinghub.com
+    Port 999
     User nikita
 
 Host scrap-dev-03
     Hostname dsc-dev-03.dc21.scrapinghub.com
+    Port 999
     User nikita
 
 Host scrap-dev-04
     Hostname dsc-dev-04.dc21.scrapinghub.com
+    Port 999
     User nikita
 
 Host github
