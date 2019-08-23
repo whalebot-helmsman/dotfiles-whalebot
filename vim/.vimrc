@@ -169,3 +169,5 @@ if &history < 1000
 endif
 
 set viminfo+=:1000
+
+let g:rainbow_active = 1
