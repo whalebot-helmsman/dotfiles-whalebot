@@ -37,6 +37,11 @@ Host scrap-dev-07
     Port 999
     User nikita
 
+Host scrap-dev-001
+    Hostname devel-dsc001.scrapinghub.com
+    Port 999
+    User nikita
+
 Host github
     Hostname github.com
 
