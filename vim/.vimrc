@@ -171,3 +171,4 @@ endif
 set viminfo+=:1000
 
 let g:rainbow_active = 1
+let g:syntastic_python_checkers = ['pyflakes']
