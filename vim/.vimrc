@@ -172,3 +172,6 @@ set viminfo+=:1000
 
 let g:rainbow_active = 1
 let g:syntastic_python_checkers = ['pyflakes']
+
+autocmd BufRead,BufNewFile *.md setlocal spell
+autocmd BufRead,BufNewFile *.rst setlocal spell
