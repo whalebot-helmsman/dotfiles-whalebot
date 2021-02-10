@@ -5,7 +5,7 @@ TEMP="$(mktemp -d -- "$DIR/firefox-XXXXXX")"
 trap "rm -rf -- '$TEMP'" INT TERM EXIT
 user_js=$TEMP/user.js
 wget \
-    'https://raw.githubusercontent.com/pyllyukko/user.js_/master/user.js' \
+    'https://raw.githubusercontent.com/pyllyukko/user.js/master/user.js' \
     --output-document="$user_js" \
     --timeout=20
 
