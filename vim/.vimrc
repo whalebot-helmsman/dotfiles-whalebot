@@ -175,3 +175,5 @@ let g:syntastic_python_checkers = ['pyflakes']
 
 autocmd BufRead,BufNewFile *.md setlocal spell
 autocmd BufRead,BufNewFile *.rst setlocal spell
+
+let g:python_highlight_all = 1
