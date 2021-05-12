@@ -6,7 +6,7 @@ ex_dir() {
     fi
 
     local moment=$1
-    if [ -z "$moment"];
+    if [ -z "$moment" ];
     then
         moment=`date '+%Y-%m-%d'`
     fi
