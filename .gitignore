@@ -1,3 +1,4 @@
 timestamp
 *.pyc
 vim/.vim/.netrwhist
+tmux/.tmux/resurrect/*
