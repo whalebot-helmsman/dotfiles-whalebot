@@ -94,6 +94,7 @@ bash/.inputrc	.inputrc
 bash/.bash_profile	.bash_profile
 pip/pip.conf	.pip/pip.conf
 tmux/.tmux.conf	.tmux.conf
+tmux/.tmux	.tmux
 '
 
 echo "$TASKS" |
