@@ -49,3 +49,8 @@ Host kinsta
   HostName 35.188.253.117
   User bitedge
   Port 21350
+
+Host common-dev
+    Hostname dev.scrapinghub.com
+    Port 999
+    User nikita
