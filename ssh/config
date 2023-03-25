@@ -13,26 +13,6 @@ Host scrap-dev-03
     Port 999
     User nikita
 
-Host scrap-dev-04
-    Hostname dsc-dev-04.dc21.scrapinghub.com
-    Port 999
-    User nikita
-
-Host scrap-dev-05
-    Hostname dsc-dev-05.dc21.scrapinghub.com
-    Port 999
-    User nikita
-
-Host scrap-dev-06
-    Hostname dsc-dev-06.dc21.scrapinghub.com
-    Port 999
-    User nikita
-
-Host scrap-dev-07
-    Hostname dsc-dev-07.dc21.scrapinghub.com
-    Port 999
-    User nikita
-
 Host scrap-dev-001
     Hostname devel-dsc001.scrapinghub.com
     Port 999
@@ -41,16 +21,12 @@ Host scrap-dev-001
 Host github
     Hostname github.com
 
-Host oc2
-  HostName 108.61.203.237
-  User bitedge
-
-Host kinsta
-  HostName 35.188.253.117
-  User bitedge
-  Port 21350
-
 Host common-dev
     Hostname dev.scrapinghub.com
     Port 999
     User nikita
+
+Host scrap-dev-002
+    HostName devel-dsc002.zyte.host
+    User nikita
+    Port 999
