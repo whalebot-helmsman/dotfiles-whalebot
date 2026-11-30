@@ -3,7 +3,7 @@ various dotfiles which stored in home
 Getting started
 ==============
 
-    wget "https://bitbucket.org/whalebot_helmsman/dotfiles-whalebot/raw/master/bash/updater.sh"
+    wget "https://raw.githubusercontent.com/whalebot-helmsman/dotfiles-whalebot/refs/heads/master/bash/updater.sh"
     bash updater.sh
 
 
